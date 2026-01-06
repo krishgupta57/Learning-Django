@@ -1,0 +1,60 @@
+Day 1
+
+Django is a framework use to make web application
+
+first command -> pip install virtualenv
+second command -> python -m venv myenvfolder                 => use to make folder
+third command -> cd myenvfolder                              => use to change directory
+fourth command -> scripts\activate                           => use to activate the enviroment
+fifth command -> pip install django                          => use to install django
+sixth command -> django-admin startproject firstproject      => use to create project
+seventh command -> cd firstproject                           => use to change directory
+eighth command -> python manage.py runserver                 => use to run that server
+
+**mvt => model view template 
+    model => database
+    view => python  
+    template => frontend -> UI/UX
+
+wsgi-> web server gatway integration
+url -> universal resource locator
+
+NOTE -> if we add any file we will have to run that server if not applied in that server
+
+To run it we have to import that file into urls.py and add path to urlpatterns
+
+In django all the function are class and return type 
+
+*******************************************************************************
+Day 2
+
+if we dont write any thing in url then it will be run default
+
+to make any new sub app 
+command -> python manage.py startapp (name of the sub app)
+
+NOTE -> then there will be no urls.py so we will have to make a new file of urls.py
+
+after that we have to make the entey of that new sub app in setting
+and in setting ther will be installed_apps
+
+then we have to make the path of that new subapp in tye main_app urls.py
+
+after that we have to make the urls.py in sub app
+
+then we have to write our views in the views.py
+
+to use migrations we have to ->python manage.py makemigration
+
+to migrate ->python manage.py migrate
+then it will migrate all the migrations
+
+to create superuser -> python manage.py createsuperuser
+
+after that we have to make 2 new folder 1 -> templates  -> html ki file 
+                                        2 -> static     -> css ki file or image
+
+if we want to make any file so we have to make that file in the templates folder
+if we want to make any css file or JS file so we have to make that file in static folder
+
+*******************************************************************************
